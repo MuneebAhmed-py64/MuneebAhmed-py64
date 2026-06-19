@@ -9,8 +9,8 @@ I design and build **scalable backend systems, APIs, and data-driven products** 
 
 * 💼 5+ years building **production-grade backend systems**
 * 🏗️ Built **multi-tenant platforms from scratch** (architecture → deployment)
-* ⚙️ متخصص in **Django, FastAPI, and scalable API design**
-* ☁️ تجربه with **AWS, Docker, and cloud deployments**
+* ⚙️ Expert in **Django, FastAPI, and scalable API design**
+* ☁️ Experience with **AWS, Docker, and cloud deployments**
 * 🤖 Working with **LLMs & ML-powered APIs**
 * 🔄 Strong focus on **clean architecture & performance optimization**
 
